@@ -1,0 +1,5 @@
+{
+  "name": "SmartScore Analyser",
+  "description": "Aplicativo de análise esportiva baseado em IA para leitura de prints e estatísticas.",
+  "requestFramePermissions": []
+}
